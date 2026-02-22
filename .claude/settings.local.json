@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/c/Users/trimu/miniconda3/envs/langchain/Scripts/jupytext:*)",
+      "Bash(conda activate:*)",
+      "Bash(pip show:*)",
+      "Bash(python3:*)",
+      "WebFetch(domain:docs.langchain.com)",
+      "Bash(conda run:*)",
+      "Bash(PYTHONIOENCODING=utf-8 python:*)",
+      "WebFetch(domain:langchain-ai.github.io)"
+    ]
+  }
+}
